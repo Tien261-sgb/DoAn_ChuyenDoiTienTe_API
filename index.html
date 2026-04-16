@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter - Professional Edition</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-wrapper">
+        <div class="converter-card">
+            <h2 class="title">Tiền Tệ API</h2>
+            
+            <div class="exchange-rate-header">
+                <p id="rate-text">Đang cập nhật tỷ giá...</p>
+            </div>
+
+            <div class="input-section">
+                <label>Số tiền</label>
+                <div class="input-control">
+                    <input type="number" id="amount" value="1" min="1">
+                    <div class="currency-select">
+                        <img id="from-flag" src="https://flagsapi.com/US/flat/64.png">
+                        <select id="from-currency"></select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="swap-container">
+                <button id="swap-btn"><i class="fa-solid fa-arrows-up-down"></i></button>
+            </div>
+
+            <div class="input-section">
+                <label>Chuyển đổi thành</label>
+                <div class="input-control readonly">
+                    <input type="text" id="result-amount" value="0" readonly>
+                    <div class="currency-select">
+                        <img id="to-flag" src="https://flagsapi.com/VN/flat/64.png">
+                        <select id="to-currency"></select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chart-container">
+                <canvas id="rateChart"></canvas>
+            </div>
+
+            <div class="quick-rates">
+                <h3>Tỷ giá phổ biến hôm nay</h3>
+                <ul id="popular-list"></ul>
+            </div>
+
+            <button id="convert-btn">Tính toán tỷ giá</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
